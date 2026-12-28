@@ -1,0 +1,18 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "WhenThere",
+    "name": "When There",
+    "abstract": "Point at any orbit line on the map and see when the ship or the planet will be there; put the camera at any place of an orbit.",
+    "author": "Geny",
+    "license": "MIT",
+    "$kref": "#/ckan/github/genyk1p/WhenThere",
+    "$vref": "#/ckan/ksp-avc",
+    "resources": {
+        "repository": "https://github.com/genyk1p/WhenThere",
+        "bugtracker": "https://github.com/genyk1p/WhenThere/issues"
+    },
+    "tags": [ "plugin", "information" ],
+    "install": [
+        { "find": "WhenThere", "install_to": "GameData" }
+    ]
+}
