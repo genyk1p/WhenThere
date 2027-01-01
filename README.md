@@ -55,7 +55,7 @@ Difficulty settings, page «Time on orbits»: **Always** (as installed), **While
 
 ## Install
 
-- **CKAN:** search for "When There" (once it is indexed).
+- **CKAN:** search for "When There".
 - **By hand:** download the zip from [Releases](https://github.com/genyk1p/WhenThere/releases) and copy `GameData/WhenThere` into the game's `GameData` folder.
 
 KSP 1.12, nothing else is needed. Safe to add to and to remove from a save.
